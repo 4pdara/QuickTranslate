@@ -385,3 +385,4 @@ CLAUDE.md                  # קובץ זה
 - בדיקות: `npm test`, `cargo test --locked`, בניית מתקיני NSIS/MSI. CI נוסף ב-`desktop-ci.yml`.
 - אין להוסיף או להשתמש במפתחות API לצורך הבדיקות: המשתמש ביקש במפורש לעבוד ללא מפתחות.
 - מצב אימות ופרסום מדויק נמצא ב-`docs/WINDOWS_QA_0.1.1.md`.
+@AGENTS.md
